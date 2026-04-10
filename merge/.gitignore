@@ -1,0 +1,11 @@
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+result
+result/*
+merge.tar.gz
+merged_mafs.parquet
+
+.nextflow
+work
+.nextflow.log
