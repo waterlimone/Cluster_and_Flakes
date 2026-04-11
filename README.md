@@ -7,3 +7,4 @@ steps and Nextflow for orchestration and checkpointing.
 - Add the rest of the steps and graphing output
 - Make a branch for AWS integration
 - Remove Bash and use a more minimal shell in the container to reduce attack vectors.
+- Add unit tests for Polars
